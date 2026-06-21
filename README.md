@@ -1,45 +1,45 @@
-# AI Lead Qualification Agent
+# AI Appointment Booking Agent
 
 ## Overview
 
-This AI-powered automation streamlines the lead qualification process by automatically evaluating incoming leads and identifying high-potential prospects. The system reduces manual effort for sales teams and ensures faster response times to qualified leads.
+An intelligent scheduling assistant that automates appointment booking and reduces administrative workload for businesses.
 
 ## Problem
 
-Sales teams often spend significant time reviewing unqualified leads, resulting in lower productivity and missed opportunities.
+Businesses often spend valuable time manually handling appointment requests, confirmations, and scheduling conflicts.
 
 ## Solution
 
-This automation uses AI to analyze lead information, generate qualification scores, and automatically categorize prospects based on their likelihood of conversion.
+This automation manages appointment requests automatically, verifies availability, and schedules appointments without human intervention.
 
 ## Features
 
-* Automated lead intake
-* AI-powered lead analysis
-* Lead scoring and categorization
-* Automated notifications
-* Google Sheets integration
-* CRM-ready workflow
+* Appointment request handling
+* Availability verification
+* Automated booking confirmation
+* Calendar integration
+* Customer notifications
+* Scheduling automation
 
 ## Workflow
 
-1. New lead is received.
-2. Lead data is processed.
-3. AI evaluates lead quality.
-4. Qualification score is generated.
-5. High-value leads are flagged.
-6. Results are stored and notifications are sent.
+1. Customer submits booking request.
+2. Available time slots are checked.
+3. Appointment is scheduled.
+4. Confirmation is sent automatically.
+5. Calendar is updated.
+6. Customer receives notification.
 
 ## Tech Stack
 
 * n8n
 * OpenAI API
-* Google Sheets
+* Google Calendar
 * Gmail
 
 ## Benefits
 
-* Reduces manual lead review time
-* Improves sales efficiency
-* Prioritizes high-converting prospects
-* Enables faster follow-up actions
+* Reduces scheduling workload
+* Improves customer experience
+* Minimizes booking conflicts
+* Increases operational efficiency
